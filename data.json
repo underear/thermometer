@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01 22:29",
+ "updated": "2026-12-02 09:01",
  "items": {
   "kospi": {
-   "value": 5284.58,
-   "chg_pct": 1.21
+   "value": 5221.17,
+   "chg_pct": 6.21
   },
   "samsung": {
    "value": 193200.0,
@@ -14,27 +14,27 @@
    "chg_pct": 1.86
   },
   "vix": {
-   "value": 20.92,
-   "chg_pct": -4.74
+   "value": 19.26,
+   "chg_pct": -12.3
   },
   "sox": {
-   "value": 9438.71,
-   "chg_pct": 2.74
+   "value": 9883.19,
+   "chg_pct": 4.71
   },
   "us10y": {
-   "value": 4.92,
-   "chg_pct": -0.26
+   "value": 5.05,
+   "chg_pct": 2.66
   },
   "usdkrw": {
-   "value": 1326.62,
-   "chg_pct": -0.36
+   "value": 1326.78,
+   "chg_pct": 0.21
   },
   "foreign": {
-   "value": 9571,
-   "date": "12.01"
+   "value": 0,
+   "date": "12.02"
   },
   "rv20": {
-   "value": 62.2,
+   "value": 63.0,
    "chg_pct": null
   },
   "vkospi": {
@@ -48,14 +48,14 @@
   "note": "공포가 큰 구간이에요"
  },
  "read": {
-  "verdict": "분할 매수 관심",
-  "tone": "buy",
-  "summary": "공포는 큰 구간이고 외국인이 사고 있어요. 방향은 확인이 안 돼요. 관심 구간 후보예요. 미 금리가 높아서 부담은 남아 있어요.",
+  "verdict": "관망",
+  "tone": "watch",
+  "summary": "공포는 크지만 방향도 수급도 아직 애매해요. 신호가 하나 더 나올 때까지 보세요.",
   "lines": [
    "공포: VKOSPI 59.7 → 경계 단계 (※옛 기록값이라 방향은 판단 못 함)",
-   "방향: 공포가 보합 (VIX -4.7%)",
-   "수급: 외국인 +9,571억원 → 사는 중 (3일째)",
-   "환율: 환율 안정 (-0.4%) · 미 10년 4.92% (부담)"
+   "방향: 공포가 꺾임 (VIX -12.3%)",
+   "수급: 외국인 +0억원 → 뚜렷하지 않음",
+   "환율: 환율 안정 (+0.2%) · 미 10년 5.05% (부담)"
   ]
  },
  "baseline": {
@@ -65,7 +65,7 @@
  "rank_pct": null,
  "diag": {
   "vkospi": "polling.finance.naver.com 값 못 찾음(키: pollingInterval,datas,time) / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / kr.investing.com HTTP 403 / www.investing.com HTTP 403 / m.investing.com HTTP 403 → 마지막 기록(2026-11-27) 값 표시",
-  "foreign": "m.naver trend 성공(20261201)"
+  "foreign": "m.naver trend 성공(20261202)"
  },
  "stages": [
   {
