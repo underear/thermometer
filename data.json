@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:29",
+ "updated": "2026-12-07 08:10",
  "items": {
   "kospi": {
    "value": 5241.55,
@@ -14,58 +14,57 @@
    "chg_pct": -6.28
   },
   "vix": {
-   "value": 20.01,
-   "chg_pct": 8.4
+   "value": 21.67,
+   "chg_pct": 17.39
   },
   "sox": {
-   "value": 10002.29,
-   "chg_pct": 3.9
+   "value": 9362.48,
+   "chg_pct": -6.4
   },
   "us10y": {
-   "value": 5.08,
-   "chg_pct": 0.0
+   "value": 5.02,
+   "chg_pct": -1.06
   },
   "usdkrw": {
-   "value": 1320.28,
-   "chg_pct": -0.4
+   "value": 1316.66,
+   "chg_pct": 0.02
+  },
+  "vkospi": {
+   "value": 48.71,
+   "chg_pct": 3.57
   },
   "foreign": {
-   "value": -10079,
-   "date": "12.04"
+   "value": 0,
+   "date": "12.07"
   },
   "rv20": {
    "value": 59.2,
    "chg_pct": null
-  },
-  "vkospi": {
-   "value": 59.7,
-   "chg_pct": 0.0,
-   "stale": "2026-11-27"
   }
  },
  "stage": {
-  "name": "경계",
-  "note": "공포가 큰 구간이에요"
+  "name": "관찰",
+  "note": "변동성이 커지는 구간이에요"
  },
  "read": {
-  "verdict": "아직 아니에요",
+  "verdict": "대기",
   "tone": "wait",
-  "summary": "공포가 더 커지는 중. 떨어지는 칼날이에요. 공포가 꺾이고 외국인이 돌아설 때까지 기다리는 쪽이 유리해요.",
+  "summary": "공포 단계가 올라갈 수 있어요. 지금은 사지 말고 지켜보세요.",
   "lines": [
-   "공포: VKOSPI 59.7 → 경계 단계 (※옛 기록값이라 방향은 판단 못 함)",
-   "방향: 공포가 확대 (VIX +8.4%)",
-   "수급: 외국인 -10,079억원 → 파는 중",
-   "환율: 환율 안정 (-0.4%) · 미 10년 5.08% (부담)"
+   "공포: VKOSPI 48.7 → 관찰 단계",
+   "방향: 공포가 확대 (VIX +17.4%)",
+   "수급: 외국인 +0억원 → 뚜렷하지 않음 (2일째)",
+   "환율: 환율 안정 (+0.0%) · 미 10년 5.02% (부담)"
   ]
  },
  "baseline": {
   "ready": false,
-  "days": 1
+  "days": 2
  },
  "rank_pct": null,
  "diag": {
-  "vkospi": "polling.finance.naver.com 값 못 찾음(키: pollingInterval,datas,time) / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / kr.investing.com HTTP 403 / www.investing.com HTTP 403 / m.investing.com HTTP 403 → 마지막 기록(2026-11-27) 값 표시",
-  "foreign": "m.naver trend 성공(20261204)"
+  "vkospi": "kr.investing.com 성공",
+  "foreign": "m.naver trend 성공(20261207)"
  },
  "stages": [
   {
