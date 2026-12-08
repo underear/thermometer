@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08 21:27",
+ "updated": "2026-12-09 08:25",
  "items": {
   "kospi": {
-   "value": 5328.41,
-   "chg_pct": 2.0
+   "value": 5223.94,
+   "chg_pct": -0.34
   },
   "samsung": {
    "value": 187000.0,
@@ -14,31 +14,31 @@
    "chg_pct": 2.92
   },
   "vix": {
-   "value": 22.2,
-   "chg_pct": -4.56
+   "value": 21.83,
+   "chg_pct": -6.15
   },
   "sox": {
-   "value": 8991.85,
-   "chg_pct": -3.96
+   "value": 8933.82,
+   "chg_pct": -0.65
   },
   "us10y": {
    "value": 5.0,
-   "chg_pct": -0.36
+   "chg_pct": 0.0
   },
   "usdkrw": {
-   "value": 1319.58,
-   "chg_pct": 0.28
+   "value": 1318.12,
+   "chg_pct": 0.17
   },
   "vkospi": {
    "value": 51.27,
    "chg_pct": 0.93
   },
   "foreign": {
-   "value": -10520,
-   "date": "12.08"
+   "value": 0,
+   "date": "12.09"
   },
   "rv20": {
-   "value": 57.5,
+   "value": 59.1,
    "chg_pct": null
   }
  },
@@ -47,24 +47,24 @@
   "note": "공포가 큰 구간이에요"
  },
  "read": {
-  "verdict": "아직 아니에요",
-  "tone": "wait",
-  "summary": "외국인이 팔고 있어요. 떨어지는 칼날이에요. 공포가 꺾이고 외국인이 돌아설 때까지 기다리는 쪽이 유리해요.",
+  "verdict": "관망",
+  "tone": "watch",
+  "summary": "공포는 크지만 방향도 수급도 아직 애매해요. 신호가 하나 더 나올 때까지 보세요.",
   "lines": [
    "공포: VKOSPI 51.3 → 경계 단계",
-   "방향: 공포가 보합 (VIX -4.6%)",
-   "수급: 외국인 -10,520억원 → 파는 중 (3일째)",
-   "환율: 환율 안정 (+0.3%) · 미 10년 5.00% (부담)"
+   "방향: 공포가 꺾임 (VIX -6.2%)",
+   "수급: 외국인 +0억원 → 뚜렷하지 않음 (4일째)",
+   "환율: 환율 안정 (+0.2%) · 미 10년 5.00% (부담)"
   ]
  },
  "baseline": {
   "ready": false,
-  "days": 3
+  "days": 4
  },
  "rank_pct": null,
  "diag": {
   "vkospi": "kr.investing.com 성공",
-  "foreign": "m.naver trend 성공(20261208)"
+  "foreign": "m.naver trend 성공(20261209)"
  },
  "stages": [
   {
