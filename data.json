@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-09 10:03",
+ "updated": "2026-12-09 11:31",
  "items": {
   "kospi": {
-   "value": 5301.19,
-   "chg_pct": 1.48
+   "value": 5292.4,
+   "chg_pct": -0.68
   },
   "samsung": {
-   "value": 183600.0,
-   "chg_pct": -1.82
+   "value": 182900.0,
+   "chg_pct": -2.19
   },
   "hynix": {
-   "value": 1251000.0,
-   "chg_pct": -1.5
+   "value": 1246000.0,
+   "chg_pct": -1.89
   },
   "vix": {
    "value": 21.83,
@@ -26,21 +26,20 @@
    "chg_pct": 0.0
   },
   "usdkrw": {
-   "value": 1320.18,
-   "chg_pct": 0.65
+   "value": 1319.38,
+   "chg_pct": 0.58
+  },
+  "vkospi": {
+   "value": 50.39,
+   "chg_pct": -1.72
   },
   "foreign": {
-   "value": -2150,
+   "value": -3982,
    "date": "12.09"
   },
   "rv20": {
-   "value": 57.3,
+   "value": 56.8,
    "chg_pct": null
-  },
-  "vkospi": {
-   "value": 51.27,
-   "chg_pct": 0.0,
-   "stale": "2026-12-09"
   }
  },
  "stage": {
@@ -48,14 +47,14 @@
   "note": "공포가 큰 구간이에요"
  },
  "read": {
-  "verdict": "관망",
-  "tone": "watch",
-  "summary": "공포는 크지만 방향도 수급도 아직 애매해요. 신호가 하나 더 나올 때까지 보세요.",
+  "verdict": "아직 아니에요",
+  "tone": "wait",
+  "summary": "외국인이 팔고 있어요. 떨어지는 칼날이에요. 공포가 꺾이고 외국인이 돌아설 때까지 기다리는 쪽이 유리해요.",
   "lines": [
-   "공포: VKOSPI 51.3 → 경계 단계 (※옛 기록값이라 방향은 판단 못 함)",
+   "공포: VKOSPI 50.4 → 경계 단계",
    "방향: 공포가 꺾임 (VIX -6.2%)",
-   "수급: 외국인 -2,150억원 → 뚜렷하지 않음 (4일째)",
-   "환율: 환율 안정 (+0.7%) · 미 10년 5.00% (부담)"
+   "수급: 외국인 -3,982억원 → 파는 중 (4일째)",
+   "환율: 환율 안정 (+0.6%) · 미 10년 5.00% (부담)"
   ]
  },
  "baseline": {
@@ -64,7 +63,7 @@
  },
  "rank_pct": null,
  "diag": {
-  "vkospi": "polling.finance.naver.com 값 못 찾음(키: pollingInterval,datas,time) / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / kr.investing.com HTTP 403 / www.investing.com HTTP 403 / m.investing.com HTTP 403 → 마지막 기록(2026-12-09) 값 표시",
+  "vkospi": "kr.investing.com 성공",
   "foreign": "m.naver trend 성공(20261209)"
  },
  "stages": [
@@ -90,10 +89,6 @@
   }
  ],
  "log": [
-  {
-   "t": "12-04 14:03",
-   "m": "해설 변경: 관망 → 아직 아니에요\n외국인이 팔고 있어요. 떨어지는 칼날이에요. 공포가 꺾이고 외국인이 돌아설 때까지 기다리는 쪽이 유리해요."
-  },
   {
    "t": "12-04 15:22",
    "m": "코스피 -5.2%"
@@ -209,6 +204,10 @@
   {
    "t": "12-08 21:27",
    "m": "외국인 코스피 순매도 -10,520억원"
+  },
+  {
+   "t": "12-09 11:31",
+   "m": "해설 변경: 관망 → 아직 아니에요\n외국인이 팔고 있어요. 떨어지는 칼날이에요. 공포가 꺾이고 외국인이 돌아설 때까지 기다리는 쪽이 유리해요."
   }
  ]
 }
