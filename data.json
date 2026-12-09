@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-09 08:25",
+ "updated": "2026-12-09 10:03",
  "items": {
   "kospi": {
-   "value": 5223.94,
-   "chg_pct": -0.34
+   "value": 5301.19,
+   "chg_pct": 1.48
   },
   "samsung": {
-   "value": 187000.0,
-   "chg_pct": 0.81
+   "value": 183600.0,
+   "chg_pct": -1.82
   },
   "hynix": {
-   "value": 1270000.0,
-   "chg_pct": 2.92
+   "value": 1251000.0,
+   "chg_pct": -1.5
   },
   "vix": {
    "value": 21.83,
@@ -26,20 +26,21 @@
    "chg_pct": 0.0
   },
   "usdkrw": {
-   "value": 1318.12,
-   "chg_pct": 0.17
-  },
-  "vkospi": {
-   "value": 51.27,
-   "chg_pct": 0.93
+   "value": 1320.18,
+   "chg_pct": 0.65
   },
   "foreign": {
-   "value": 0,
+   "value": -2150,
    "date": "12.09"
   },
   "rv20": {
-   "value": 59.1,
+   "value": 57.3,
    "chg_pct": null
+  },
+  "vkospi": {
+   "value": 51.27,
+   "chg_pct": 0.0,
+   "stale": "2026-12-09"
   }
  },
  "stage": {
@@ -51,10 +52,10 @@
   "tone": "watch",
   "summary": "공포는 크지만 방향도 수급도 아직 애매해요. 신호가 하나 더 나올 때까지 보세요.",
   "lines": [
-   "공포: VKOSPI 51.3 → 경계 단계",
+   "공포: VKOSPI 51.3 → 경계 단계 (※옛 기록값이라 방향은 판단 못 함)",
    "방향: 공포가 꺾임 (VIX -6.2%)",
-   "수급: 외국인 +0억원 → 뚜렷하지 않음 (4일째)",
-   "환율: 환율 안정 (+0.2%) · 미 10년 5.00% (부담)"
+   "수급: 외국인 -2,150억원 → 뚜렷하지 않음 (4일째)",
+   "환율: 환율 안정 (+0.7%) · 미 10년 5.00% (부담)"
   ]
  },
  "baseline": {
@@ -63,7 +64,7 @@
  },
  "rank_pct": null,
  "diag": {
-  "vkospi": "kr.investing.com 성공",
+  "vkospi": "polling.finance.naver.com 값 못 찾음(키: pollingInterval,datas,time) / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / kr.investing.com HTTP 403 / www.investing.com HTTP 403 / m.investing.com HTTP 403 → 마지막 기록(2026-12-09) 값 표시",
   "foreign": "m.naver trend 성공(20261209)"
  },
  "stages": [
