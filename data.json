@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 16:21",
+ "updated": "2026-12-14 22:09",
  "items": {
   "kospi": {
    "value": 5131.24,
@@ -14,8 +14,8 @@
    "chg_pct": 2.23
   },
   "vix": {
-   "value": 23.25,
-   "chg_pct": -11.36
+   "value": 23.58,
+   "chg_pct": 1.42
   },
   "sox": {
    "value": 9167.84,
@@ -26,20 +26,21 @@
    "chg_pct": -0.93
   },
   "usdkrw": {
-   "value": 1321.24,
-   "chg_pct": -0.35
-  },
-  "vkospi": {
-   "value": 48.38,
-   "chg_pct": -2.34
+   "value": 1324.96,
+   "chg_pct": -0.07
   },
   "foreign": {
-   "value": -9543,
+   "value": -9626,
    "date": "12.14"
   },
   "rv20": {
    "value": 59.1,
    "chg_pct": null
+  },
+  "vkospi": {
+   "value": 48.38,
+   "chg_pct": 0.0,
+   "stale": "2026-12-14"
   }
  },
  "stage": {
@@ -51,10 +52,10 @@
   "tone": "wait",
   "summary": "공포 단계가 올라갈 수 있어요. 지금은 사지 말고 지켜보세요.",
   "lines": [
-   "공포: VKOSPI 48.4 → 관찰 단계",
-   "방향: 공포가 꺾임 (VIX -11.4%)",
-   "수급: 외국인 -9,543억원 → 파는 중 (7일째)",
-   "환율: 환율 안정 (-0.3%) · 미 10년 4.88% (부담)"
+   "공포: VKOSPI 48.4 → 관찰 단계 (※옛 기록값이라 방향은 판단 못 함)",
+   "방향: 공포가 보합 (VIX +1.4%)",
+   "수급: 외국인 -9,626억원 → 파는 중 (7일째)",
+   "환율: 환율 안정 (-0.1%) · 미 10년 4.88% (부담)"
   ]
  },
  "baseline": {
@@ -63,7 +64,7 @@
  },
  "rank_pct": null,
  "diag": {
-  "vkospi": "kr.investing.com 성공",
+  "vkospi": "polling.finance.naver.com 값 못 찾음(키: pollingInterval,datas,time) / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / kr.investing.com HTTP 403 / www.investing.com HTTP 403 / m.investing.com HTTP 403 → 마지막 기록(2026-12-14) 값 표시",
   "foreign": "m.naver trend 성공(20261214)"
  },
  "stages": [
@@ -89,10 +90,6 @@
   }
  ],
  "log": [
-  {
-   "t": "12-11 12:02",
-   "m": "미국 VIX +26.5%"
-  },
   {
    "t": "12-11 12:02",
    "m": "필라델피아 반도체 -4.7%"
@@ -207,6 +204,10 @@
   },
   {
    "t": "12-14 16:21",
+   "m": "필라델피아 반도체 +4.2%"
+  },
+  {
+   "t": "12-14 22:09",
    "m": "필라델피아 반도체 +4.2%"
   }
  ]
