@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22 21:03",
+ "updated": "2026-12-23 07:56",
  "items": {
   "kospi": {
-   "value": 5173.41,
-   "chg_pct": -2.21
+   "value": 5290.34,
+   "chg_pct": 2.72
   },
   "samsung": {
    "value": 178900.0,
@@ -14,27 +14,27 @@
    "chg_pct": -5.21
   },
   "vix": {
-   "value": 17.74,
-   "chg_pct": 4.35
+   "value": 17.35,
+   "chg_pct": 2.06
   },
   "sox": {
-   "value": 10125.62,
-   "chg_pct": -0.67
+   "value": 9662.63,
+   "chg_pct": -4.57
   },
   "us10y": {
    "value": 5.01,
-   "chg_pct": 0.62
+   "chg_pct": 0.02
   },
   "usdkrw": {
-   "value": 1338.09,
-   "chg_pct": -0.32
+   "value": 1336.6,
+   "chg_pct": -0.43
   },
   "foreign": {
-   "value": -11294,
-   "date": "12.22"
+   "value": 0,
+   "date": "12.23"
   },
   "rv20": {
-   "value": 50.9,
+   "value": 54.4,
    "chg_pct": null
   },
   "vkospi": {
@@ -48,14 +48,14 @@
   "note": "변동성이 커지는 구간이에요"
  },
  "read": {
-  "verdict": "대기",
-  "tone": "wait",
-  "summary": "공포 단계가 올라갈 수 있어요. 지금은 사지 말고 지켜보세요.",
+  "verdict": "관망",
+  "tone": "watch",
+  "summary": "뚜렷한 신호가 없어요. 지켜보세요.",
   "lines": [
    "공포: VKOSPI 49.3 → 관찰 단계 (※옛 기록값이라 방향은 판단 못 함)",
-   "방향: 공포가 보합 (VIX +4.3%)",
-   "수급: 외국인 -11,294억원 → 파는 중 (13일째)",
-   "환율: 환율 안정 (-0.3%) · 미 10년 5.01% (부담)"
+   "방향: 공포가 보합 (VIX +2.1%)",
+   "수급: 외국인 +0억원 → 뚜렷하지 않음 (14일째)",
+   "환율: 환율 안정 (-0.4%) · 미 10년 5.01% (부담)"
   ]
  },
  "baseline": {
@@ -65,7 +65,7 @@
  "rank_pct": null,
  "diag": {
   "vkospi": "polling.finance.naver.com 값 못 찾음(키: pollingInterval,datas,time) / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / kr.investing.com HTTP 403 / www.investing.com HTTP 403 / m.investing.com HTTP 403 → 마지막 기록(2026-12-17) 값 표시",
-  "foreign": "m.naver trend 성공(20261222)"
+  "foreign": "m.naver trend 성공(20261223)"
  },
  "stages": [
   {
