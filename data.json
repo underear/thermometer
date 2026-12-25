@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25 10:45",
+ "updated": "2026-12-25 11:42",
  "items": {
   "kospi": {
-   "value": 5223.44,
-   "chg_pct": 0.97
+   "value": 5246.43,
+   "chg_pct": 0.44
   },
   "samsung": {
    "value": 183700.0,
@@ -26,7 +26,7 @@
    "chg_pct": 0.0
   },
   "usdkrw": {
-   "value": 1333.06,
+   "value": 1333.02,
    "chg_pct": -0.24
   },
   "foreign": {
