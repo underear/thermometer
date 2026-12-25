@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 09:39",
+ "updated": "2026-12-25 10:45",
  "items": {
   "kospi": {
    "value": 5223.44,
@@ -26,7 +26,7 @@
    "chg_pct": 0.0
   },
   "usdkrw": {
-   "value": 1333.07,
+   "value": 1333.06,
    "chg_pct": -0.24
   },
   "foreign": {
