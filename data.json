@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 03:55",
+ "updated": "2027-01-01 11:58",
  "items": {
   "kospi": {
    "value": 5177.8,
@@ -14,24 +14,20 @@
    "chg_pct": -2.85
   },
   "vix": {
-   "value": 18.58,
-   "chg_pct": 10.46
+   "value": 17.69,
+   "chg_pct": 5.17
   },
   "sox": {
-   "value": 9277.59,
-   "chg_pct": -2.25
+   "value": 9339.92,
+   "chg_pct": -1.6
   },
   "us10y": {
-   "value": 5.21,
-   "chg_pct": 3.01
+   "value": 5.2,
+   "chg_pct": 2.85
   },
   "usdkrw": {
-   "value": 1330.25,
-   "chg_pct": -0.02
-  },
-  "vkospi": {
-   "value": 41.49,
-   "chg_pct": -1.26
+   "value": 1333.61,
+   "chg_pct": 0.23
   },
   "foreign": {
    "value": 0,
@@ -40,6 +36,11 @@
   "rv20": {
    "value": 38.1,
    "chg_pct": null
+  },
+  "vkospi": {
+   "value": 41.49,
+   "chg_pct": 0.0,
+   "stale": "2027-01-01"
   }
  },
  "stage": {
@@ -51,10 +52,10 @@
   "tone": "wait",
   "summary": "공포 단계가 올라갈 수 있어요. 지금은 사지 말고 지켜보세요.",
   "lines": [
-   "공포: VKOSPI 41.5 → 관찰 단계",
-   "방향: 공포가 확대 (VIX +10.5%)",
+   "공포: VKOSPI 41.5 → 관찰 단계 (※옛 기록값이라 방향은 판단 못 함)",
+   "방향: 공포가 확대 (VIX +5.2%)",
    "수급: 외국인 +0억원 → 뚜렷하지 않음 (4일째)",
-   "환율: 환율 안정 (-0.0%) · 미 10년 5.21% (부담)"
+   "환율: 환율 안정 (+0.2%) · 미 10년 5.20% (부담)"
   ]
  },
  "baseline": {
@@ -63,7 +64,7 @@
  },
  "rank_pct": null,
  "diag": {
-  "vkospi": "kr.investing.com 성공",
+  "vkospi": "polling.finance.naver.com 값 못 찾음(키: pollingInterval,datas,time) / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / m.stock.naver.com HTTP 409 / kr.investing.com HTTP 403 / www.investing.com HTTP 403 / m.investing.com HTTP 403 → 마지막 기록(2027-01-01) 값 표시",
   "foreign": "m.naver trend 성공(20270101)"
  },
  "stages": [
