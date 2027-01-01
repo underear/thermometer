@@ -128,5 +128,10 @@
   "date": "2027-01-01",
   "vkospi": 41.49,
   "foreign": 0
+ },
+ {
+  "date": "2027-01-02",
+  "vkospi": null,
+  "foreign": 0
  }
 ]
